@@ -244,6 +244,9 @@ def get_command_environment(
     if https_proxy:
         env["https_proxy"] = https_proxy
 
+    # Use C locale for command string
+    env["LANG"] = "C"
+
     return env
 
 
